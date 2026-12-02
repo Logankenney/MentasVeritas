@@ -138,7 +138,7 @@
   .page:not(.logo-stage) .lede, .page:not(.logo-stage) .intro, .page:not(.logo-stage) .note { margin-left: auto; margin-right: auto; }
   .page:not(.logo-stage) .lede strong { margin-left: auto; margin-right: auto; }
   .page:not(.logo-stage) .actions { justify-content: center; }
-  .panel, .table-wrap, .steps, .grid, .faq-list, .status { width: 100%; text-align: left; }
+  .panel, .table-wrap, .steps, .grid, .status { width: 100%; text-align: left; }
   .grid { text-align: center; }
   .panel > .intro { text-align: center; }
   .status { align-items: center; text-align: center; }
@@ -270,16 +270,6 @@
   .product p { color: var(--fg-2); font-size: 1.1rem; max-width: 24ch; }
   .product .btn { margin-top: .4rem; }
 
-  /* FAQ */
-  .faq-list { display: grid; gap: 0; max-width: 44rem; margin: 0 auto; }
-  details { border-bottom: 1px solid rgba(255,255,255,.12); padding: 0; }
-  details:first-of-type { border-top: 1px solid rgba(255,255,255,.12); }
-  summary { cursor: pointer; padding: 1.1rem 0; font-weight: 500; font-size: 1.1rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
-  summary::-webkit-details-marker { display: none; }
-  summary::after { content: "+"; color: var(--accent); font-weight: 500; font-size: 1.2rem; line-height: 1; }
-  details[open] summary::after { content: "−"; }
-  details p { color: var(--fg-2); padding-bottom: 1.2rem; font-size: 1.05rem; }
-
   /* Contact */
   .status { padding: clamp(1rem, 4vw, 2rem) 0; display: flex; flex-direction: column; gap: 1.1rem; }
   .contact { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; }
@@ -306,7 +296,6 @@
       <a href="#services">Services</a>
       <a href="#process">How we work</a>
       <a href="#about">About</a>
-      <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
       <div class="menu" id="products-menu">
         <a href="#products">Products</a><button class="menu-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="products-list" aria-label="Show products"><svg viewBox="0 0 10 6" width="8" height="5" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -460,19 +449,6 @@
         <div class="card"><h3>Measurable</h3><p>We agree the test before we start.</p></div>
         <div class="card"><h3>Explainable</h3><p>We can always say why.</p></div>
         <div class="card"><h3>Yours</h3><p>We leave you owning everything.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq" class="page" aria-labelledby="faq-h">
-    <div class="wrap">
-      <h2 id="faq-h">What we get asked first.</h2>
-      <div class="faq-list">
-        <details><summary>Are we too small for this?</summary><p>No. We built the working session for exactly that. The best Ai projects are often small, specific and cheap to prove.</p></details>
-        <details><summary>Which Ai vendors do you use?</summary><p>Whichever fits your data, budget and risk. We put the choice, and the reasons, in writing.</p></details>
-        <details><summary>What happens to our data?</summary><p>We keep it where it belongs, under no-training terms, and we delete working copies and confirm it in writing when we are done.</p></details>
-        <details><summary>Do you work with companies outside your country?</summary><p>Yes. We work remotely with clients wherever they are, and we review against the markets you actually serve.</p></details>
-        <details><summary>Who owns what we build?</summary><p>You do, on payment. We license anything of ours inside it to you permanently.</p></details>
       </div>
     </div>
   </section>
