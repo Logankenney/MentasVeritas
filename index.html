@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Mentis Veritas. High IQ, powered by AI. We think with you about where AI belongs, and we build bespoke LLM systems to make it work.">
+<meta name="description" content="Mentis Veritas. High IQ, powered by Ai. We think with you about where Ai belongs, and we build bespoke LLM systems to make it work.">
 <link rel="canonical" href="https://mentisveritas.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mentis Veritas">
-<meta property="og:title" content="Mentis Veritas · AI consulting and custom LLM systems">
-<meta property="og:description" content="Mentis Veritas. High IQ, powered by AI. We think with you about where AI belongs, and we build bespoke LLM systems to make it work.">
+<meta property="og:title" content="Mentis Veritas · Ai consulting and custom LLM systems">
+<meta property="og:description" content="Mentis Veritas. High IQ, powered by Ai. We think with you about where Ai belongs, and we build bespoke LLM systems to make it work.">
 <meta property="og:url" content="https://mentisveritas.com/">
 <meta property="og:image" content="https://mentisveritas.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Mentis Veritas. Truth in Mind.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mentis Veritas · AI consulting and custom LLM systems">
-<meta name="twitter:description" content="Mentis Veritas. High IQ, powered by AI. We think with you about where AI belongs, and we build bespoke LLM systems to make it work.">
+<meta name="twitter:title" content="Mentis Veritas · Ai consulting and custom LLM systems">
+<meta name="twitter:description" content="Mentis Veritas. High IQ, powered by Ai. We think with you about where Ai belongs, and we build bespoke LLM systems to make it work.">
 <meta name="twitter:image" content="https://mentisveritas.com/og-image.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Mentis Veritas", "url": "https://mentisveritas.com/", "logo": "https://mentisveritas.com/apple-touch-icon.png", "email": "hello@mentisveritas.com", "description": "AI consulting and bespoke LLM systems. We think with you about where AI belongs, and we build the systems to make it work.", "brand": [{"@type": "Brand", "name": "Noodle Mind Ai", "url": "https://logankenney.github.io/Noodle/"}, {"@type": "Brand", "name": "Smart Docs Ai", "url": "https://logankenney.github.io/smart-docs-ai/"}, {"@type": "Brand", "name": "Agile Ai", "url": "https://logankenney.github.io/Agile_Ai/"}, {"@type": "Brand", "name": "Family Map", "url": "https://logankenney.github.io/Family-History/"}]}</script>
-<title>Mentis Veritas · AI consulting and custom LLM systems</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Mentis Veritas", "url": "https://mentisveritas.com/", "logo": "https://mentisveritas.com/apple-touch-icon.png", "email": "hello@mentisveritas.com", "description": "Ai consulting and bespoke LLM systems. We think with you about where Ai belongs, and we build the systems to make it work.", "brand": [{"@type": "Brand", "name": "Noodle Mind Ai", "url": "https://logankenney.github.io/Noodle/"}, {"@type": "Brand", "name": "Smart Docs Ai", "url": "https://logankenney.github.io/smart-docs-ai/"}, {"@type": "Brand", "name": "Agile Ai", "url": "https://logankenney.github.io/Agile_Ai/"}, {"@type": "Brand", "name": "Family Map", "url": "https://logankenney.github.io/Family-History/"}]}</script>
+<title>Mentis Veritas · Ai consulting and custom LLM systems</title>
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -138,7 +138,7 @@
   .page:not(.logo-stage) .lede, .page:not(.logo-stage) .intro, .page:not(.logo-stage) .note { margin-left: auto; margin-right: auto; }
   .page:not(.logo-stage) .lede strong { margin-left: auto; margin-right: auto; }
   .page:not(.logo-stage) .actions { justify-content: center; }
-  .panel, .table-wrap, .steps, .grid, .faq-list, .status { width: 100%; text-align: left; }
+  .panel, .table-wrap, .steps, .grid, .status { width: 100%; text-align: left; }
   .grid { text-align: center; }
   .panel > .intro { text-align: center; }
   .status { align-items: center; text-align: center; }
@@ -211,6 +211,8 @@
   .cycle.hovering .cycle-desc.on { opacity: 1 !important; }
   .cycle-stages li { transition: color .2s ease; }
   .cycle-stages li:hover, .cycle-stages li:focus-visible { color: var(--accent); }
+  /* Nothing can be pointed at or tabbed to until the pass has finished (Logan 2026-12-02) */
+  .cycle.locked .cycle-orb, .cycle.locked .cycle-stages li { pointer-events: none; }
   @media (min-width: 761px) {
     .cycle { display: block; position: relative; height: 28rem; }
     .cycle-ring { position: absolute; left: 50%; top: 3.75rem; width: 22rem; margin-left: -11rem; }
@@ -225,32 +227,32 @@
     .cycle-stages .k6 { right: calc(50% + 9.4rem); top: 10.9rem; width: calc(50% - 9.4rem); transform: translateY(-50%); text-align: right; }
   }
   @media (prefers-reduced-motion: no-preference) {
-    /* One pass of about twenty-four seconds, replayed each time the page is opened (Logan 2026-11-26: no "First we…" cue, faster; the centre line fades in
+    /* One pass of about twelve seconds (twice the earlier speed, Logan 2026-12-02), replayed each time the page is opened (Logan 2026-11-26: no "First we…" cue, faster; the centre line fades in
        first and holds before anything moves). Per stage: the orb and its name, a line about it in the centre, and when that has faded the next piece of the
        circle draws. No ring is visible until the work moves forward. */
-    .cycle-desc { animation: cyc-desc 2.2s ease both; }
-    .cycle-orb, .cycle-stages li, .cycle-full, .cycle-node { animation: fadein .6s ease both; }
-    .cycle-arc { stroke-dasharray: 116 116; animation: cyc-draw .9s cubic-bezier(.4,0,.2,1) both; }
-    .cycle-desc.k1 { animation-delay: 0.22s; animation-duration: 4.62s; }
-    .cycle-orb.k1, .cycle-stages .k1 { animation-delay: 2.64s; }
-    .cycle-arc.a1 { animation-delay: 4.84s; }
-    .cycle-orb.k2, .cycle-stages .k2 { animation-delay: 5.72s; }
-    .cycle-desc.k2 { animation-delay: 6.05s; }
-    .cycle-arc.a2 { animation-delay: 8.25s; }
-    .cycle-orb.k3, .cycle-stages .k3 { animation-delay: 9.13s; }
-    .cycle-desc.k3 { animation-delay: 9.46s; }
-    .cycle-arc.a3 { animation-delay: 11.66s; }
-    .cycle-orb.k4, .cycle-stages .k4 { animation-delay: 12.54s; }
-    .cycle-desc.k4 { animation-delay: 12.87s; }
-    .cycle-arc.a4 { animation-delay: 15.07s; }
-    .cycle-orb.k5, .cycle-stages .k5 { animation-delay: 15.95s; }
-    .cycle-desc.k5 { animation-delay: 16.28s; }
-    .cycle-arc.a5 { animation-delay: 18.48s; }
-    .cycle-orb.k6, .cycle-stages .k6 { animation-delay: 19.36s; }
-    .cycle-desc.k6 { animation-delay: 19.69s; }
-    .cycle-arc.a6 { animation-delay: 21.89s; animation-duration: 1s; }
-    .cycle-full { animation-delay: 23.1s; animation-duration: .8s; }
-    .cycle-node { animation-delay: 23.87s; }
+    .cycle-desc { animation: cyc-desc 1.1s ease both; }
+    .cycle-orb, .cycle-stages li, .cycle-full, .cycle-node { animation: fadein .3s ease both; }
+    .cycle-arc { stroke-dasharray: 116 116; animation: cyc-draw .45s cubic-bezier(.4,0,.2,1) both; }
+    .cycle-desc.k1 { animation-delay: 0.11s; animation-duration: 2.31s; }
+    .cycle-orb.k1, .cycle-stages .k1 { animation-delay: 1.32s; }
+    .cycle-arc.a1 { animation-delay: 2.42s; }
+    .cycle-orb.k2, .cycle-stages .k2 { animation-delay: 2.86s; }
+    .cycle-desc.k2 { animation-delay: 3.025s; }
+    .cycle-arc.a2 { animation-delay: 4.125s; }
+    .cycle-orb.k3, .cycle-stages .k3 { animation-delay: 4.565s; }
+    .cycle-desc.k3 { animation-delay: 4.73s; }
+    .cycle-arc.a3 { animation-delay: 5.83s; }
+    .cycle-orb.k4, .cycle-stages .k4 { animation-delay: 6.27s; }
+    .cycle-desc.k4 { animation-delay: 6.435s; }
+    .cycle-arc.a4 { animation-delay: 7.535s; }
+    .cycle-orb.k5, .cycle-stages .k5 { animation-delay: 7.975s; }
+    .cycle-desc.k5 { animation-delay: 8.14s; }
+    .cycle-arc.a5 { animation-delay: 9.24s; }
+    .cycle-orb.k6, .cycle-stages .k6 { animation-delay: 9.68s; }
+    .cycle-desc.k6 { animation-delay: 9.845s; }
+    .cycle-arc.a6 { animation-delay: 10.945s; animation-duration: .5s; }
+    .cycle-full { animation-delay: 11.55s; animation-duration: .4s; }
+    .cycle-node { animation-delay: 11.935s; }
     @keyframes cyc-desc { 0% { opacity: 0; } 16%, 82% { opacity: 1; } 100% { opacity: 0; } }
     @keyframes cyc-draw { from { stroke-dashoffset: 116; } to { stroke-dashoffset: 0; } }
   }
@@ -267,16 +269,6 @@
   .product h3 { font-family: var(--display); font-weight: 500; font-size: 1.6rem; }
   .product p { color: var(--fg-2); font-size: 1.1rem; max-width: 24ch; }
   .product .btn { margin-top: .4rem; }
-
-  /* FAQ */
-  .faq-list { display: grid; gap: 0; max-width: 44rem; margin: 0 auto; }
-  details { border-bottom: 1px solid rgba(255,255,255,.12); padding: 0; }
-  details:first-of-type { border-top: 1px solid rgba(255,255,255,.12); }
-  summary { cursor: pointer; padding: 1.1rem 0; font-weight: 500; font-size: 1.1rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
-  summary::-webkit-details-marker { display: none; }
-  summary::after { content: "+"; color: var(--accent); font-weight: 500; font-size: 1.2rem; line-height: 1; }
-  details[open] summary::after { content: "−"; }
-  details p { color: var(--fg-2); padding-bottom: 1.2rem; font-size: 1.05rem; }
 
   /* Contact */
   .status { padding: clamp(1rem, 4vw, 2rem) 0; display: flex; flex-direction: column; gap: 1.1rem; }
@@ -304,7 +296,6 @@
       <a href="#services">Services</a>
       <a href="#process">How we work</a>
       <a href="#about">About</a>
-      <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
       <div class="menu" id="products-menu">
         <a href="#products">Products</a><button class="menu-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="products-list" aria-label="Show products"><svg viewBox="0 0 10 6" width="8" height="5" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -312,7 +303,7 @@
           <a href="https://logankenney.github.io/Noodle/" rel="noopener">Noodle Mind Ai</a>
           <a href="https://logankenney.github.io/smart-docs-ai/" rel="noopener">Smart Docs Ai</a>
           <a href="https://logankenney.github.io/Agile_Ai/" rel="noopener">Agile Ai</a>
-          <a href="/gabriel/">Gabriel</a>
+          <a href="/gabriel/">Gabriel Ai</a>
           <a href="https://logankenney.github.io/Family-History/" rel="noopener">Family Map</a>
         </div>
       </div>
@@ -349,7 +340,7 @@
 
   <section id="services" class="page" aria-labelledby="services-h">
     <div class="wrap">
-      <h2 id="services-h">High IQ, Powered by AI</h2>
+      <h2 id="services-h">High IQ, Powered by Ai</h2>
       <div class="tabs" role="tablist" aria-label="Services">
         <button role="tab" id="tab-guidance" aria-selected="true" aria-controls="panel-guidance">Guidance</button>
         <button role="tab" id="tab-systems" aria-selected="false" aria-controls="panel-systems" tabindex="-1">Custom systems</button>
@@ -387,7 +378,7 @@
             <path class="cycle-arc a4" d="M179.12 348.54 A150 150 0 0 1 81.8 292.35"/>
             <path class="cycle-arc a5" d="M60.92 256.19 A150 150 0 0 1 60.92 143.81"/>
             <path class="cycle-arc a6" d="M81.8 107.65 A150 150 0 0 1 179.12 51.46"/>
-            <g class="cycle-node"><circle r="3" fill="#ffffff"><animateMotion dur="12s" repeatCount="indefinite" path="M200 50 A150 150 0 1 1 200 350 A150 150 0 1 1 200 50"/></circle></g>
+            <g class="cycle-node"><circle r="3" fill="#ffffff"><animateMotion dur="6s" repeatCount="indefinite" path="M200 50 A150 150 0 1 1 200 350 A150 150 0 1 1 200 50"/></circle></g>
             <g class="cycle-orb k1" transform="translate(200 50)"><circle r="26" fill="url(#cyc-halo)"/><circle r="9.5" fill="url(#cyc-core)"/></g>
             <g class="cycle-orb k2" transform="translate(329.9 125)"><circle r="26" fill="url(#cyc-halo)"/><circle r="9.5" fill="url(#cyc-core)"/></g>
             <g class="cycle-orb k3" transform="translate(329.9 275)"><circle r="26" fill="url(#cyc-halo)"/><circle r="9.5" fill="url(#cyc-core)"/></g>
@@ -435,9 +426,9 @@
           <a class="btn primary" href="https://logankenney.github.io/Agile_Ai/" rel="noopener">Visit Agile Ai</a>
         </div>
         <div class="product">
-          <h3>Gabriel</h3>
+          <h3>Gabriel Ai</h3>
           <p>Divine information. God Mode answers and ideas from anything you bring.</p>
-          <a class="btn primary" href="/gabriel/">Visit Gabriel</a>
+          <a class="btn primary" href="/gabriel/">Visit Gabriel Ai</a>
         </div>
         <div class="product">
           <h3>Family Map</h3>
@@ -451,32 +442,19 @@
   <section id="about" class="page hero" aria-labelledby="about-h">
     <div class="wrap">
       <h1 id="about-h">Truth in Mind.</h1>
-      <p class="lede"><strong>High IQ, powered by AI.</strong> We bring sharper thinking to where AI belongs in your business, and we build the systems to make it work. For companies of every size.</p>
+      <p class="lede"><strong>High IQ, powered by Ai.</strong> We bring sharper thinking to where Ai belongs in your business, and we build the systems to make it work.</p>
       <div class="actions">
         <a class="btn primary" href="#contact">Start a conversation</a>
         <a class="btn" href="#services">See what we do</a>
       </div>
-      <h2>We are independent by design.</h2>
-      <p class="lede">Mentis Veritas is led by Logan Kenney. We put human judgment first and use AI as the multiplier. We take no reseller margins and no referral fees, and your data never trains anything for anyone else. The name is Latin for “truth in mind”: the standard we hold every recommendation and every system to.</p>
+      <h2>Independent by design.</h2>
+      <p class="lede">“Truth in mind” is the standard we operate within.</p>
       <div class="grid">
         <div class="card"><h3>Intelligent</h3><p>We think first, then automate.</p></div>
         <div class="card"><h3>Independent</h3><p>We sell advice, nothing else.</p></div>
         <div class="card"><h3>Measurable</h3><p>We agree the test before we start.</p></div>
         <div class="card"><h3>Explainable</h3><p>We can always say why.</p></div>
         <div class="card"><h3>Yours</h3><p>We leave you owning everything.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq" class="page" aria-labelledby="faq-h">
-    <div class="wrap">
-      <h2 id="faq-h">What we get asked first.</h2>
-      <div class="faq-list">
-        <details><summary>Are we too small for this?</summary><p>No. We built the working session for exactly that. The best AI projects are often small, specific and cheap to prove.</p></details>
-        <details><summary>Which AI vendors do you use?</summary><p>Whichever fits your data, budget and risk. We put the choice, and the reasons, in writing.</p></details>
-        <details><summary>What happens to our data?</summary><p>We keep it where it belongs, under no-training terms, and we delete working copies and confirm it in writing when we are done.</p></details>
-        <details><summary>Do you work with companies outside your country?</summary><p>Yes. We work remotely with clients wherever they are, and we review against the markets you actually serve.</p></details>
-        <details><summary>Who owns what we build?</summary><p>You do, on payment. We license anything of ours inside it to you permanently.</p></details>
       </div>
     </div>
   </section>
@@ -563,11 +541,32 @@
       };
       Array.prototype.forEach.call(cycle.querySelectorAll('.cycle-orb, .cycle-stages li'), function (el) {
         var k = ((el.getAttribute('class') || '').match(/\bk[1-6]\b/) || [])[0];
-        el.addEventListener('pointerenter', function () { setStage(k); });
+        el.addEventListener('pointerenter', function () { if (!cycle.classList.contains('locked')) setStage(k); });
         el.addEventListener('pointerleave', function () { setStage(null); });
-        el.addEventListener('focus', function () { setStage(k); });
+        el.addEventListener('focus', function () { if (!cycle.classList.contains('locked')) setStage(k); });
         el.addEventListener('blur', function () { setStage(null); });
       });
+
+      // The stages only become live once the pass has finished: locked while it plays, unlocked when the last piece (the orbit node) has faded in.
+      // Each visit to the page replays the pass, so it locks again. Reduced motion has no pass, so it is never locked.
+      var stageItems = cycle.querySelectorAll('.cycle-stages li');
+      var cycleNode = cycle.querySelector('.cycle-node');
+      var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var unlockTimer;
+      var setLocked = function (on) {
+        cycle.classList.toggle('locked', on);
+        for (var i = 0; i < stageItems.length; i++) stageItems[i].setAttribute('tabindex', on ? '-1' : '0');
+        if (on) setStage(null);
+        clearTimeout(unlockTimer);
+      };
+      var lockForPass = function () {
+        if (still || !cycle.closest('.page.active')) return;
+        setLocked(true);
+        unlockTimer = setTimeout(function () { setLocked(false); }, 13000); // backstop in case the end of the pass is never reported
+      };
+      if (cycleNode) cycleNode.addEventListener('animationend', function () { setLocked(false); });
+      window.addEventListener('hashchange', lockForPass);
+      lockForPass();
     }
 
   })();
