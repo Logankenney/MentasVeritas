@@ -174,6 +174,8 @@
   .panel > .intro { grid-column: 1 / -1; display: flex; flex-direction: column; gap: .6rem; padding-bottom: .25rem; }
   .panel .col { padding: .5rem .25rem; max-width: 52rem; margin: 0 auto; text-align: center; }
   .panel .col p { color: var(--fg-2); font-size: 1.05rem; line-height: 1.7; }
+  /* Services: a small Albert scene under each tab's line (albert-scenes.js, AL-67) */
+  .albert-scene { display: block; width: min(100%, 26rem); height: auto; aspect-ratio: 2 / 1; margin: 0 auto; }
   @media (max-width: 640px) { .panel { grid-template-columns: 1fr; } }
 
   /* Tables: open, hairline rows, no card */
@@ -348,14 +350,17 @@
 
       <div class="panel" role="tabpanel" id="panel-guidance" aria-labelledby="tab-guidance">
         <div class="col"><p>Learned Behavior Private LLM and Agent Development Systems built to Supercharge your workflow</p></div>
+        <canvas class="albert-scene" data-scene="guidance" width="480" height="240" role="img" aria-label="Albert, our Ai agent, writes at his board and points to a private workflow that runs faster each time it learns."></canvas>
       </div>
 
       <div class="panel" role="tabpanel" id="panel-systems" aria-labelledby="tab-systems" hidden>
         <div class="col"><p>Design assistants that think alongside your teams, pipelines that make sense of your documents, and connections to the tools you already run.</p></div>
+        <canvas class="albert-scene" data-scene="systems" width="480" height="240" role="img" aria-label="Albert presents a pipeline: documents go in and come out in order, and it plugs into a tool you already use."></canvas>
       </div>
 
       <div class="panel" role="tabpanel" id="panel-verify" aria-labelledby="tab-verify" hidden>
         <div class="col"><p>Evaluate against real cases as they grow. Watch drift, cost and failure. Test every change before production. Keep the trail that lets someone say why.</p></div>
+        <canvas class="albert-scene" data-scene="verify" width="480" height="240" role="img" aria-label="Albert gives a thumbs up while a result stays inside its limits, drift is flagged, each change is ticked and a trail is kept."></canvas>
       </div>
     </div>
   </section>
@@ -473,6 +478,8 @@
   </div>
 </footer>
 
+<script src="mee/albert.js"></script>
+<script src="albert-scenes.js" defer></script>
 <script>
   (function () {
     // Tabs
