@@ -1,0 +1,12 @@
+{
+  "Gabriel": {
+    "agent": "Gabriel",
+    "bytes": 39169,
+    "control": "Jarvis Mee Agents",
+    "global": "MeeGabriel",
+    "mee_rev": 10,
+    "path": "mee/gabriel.js",
+    "sha256": "68f540f5fc2c5378c280cf929140ad9c060ddd39f0e35cd269f058ae0b93a3ea",
+    "source": "docs/Mee Agents/Gabriel/gabriel.js"
+  }
+}
