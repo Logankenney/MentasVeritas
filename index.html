@@ -211,6 +211,8 @@
   .cycle.hovering .cycle-desc.on { opacity: 1 !important; }
   .cycle-stages li { transition: color .2s ease; }
   .cycle-stages li:hover, .cycle-stages li:focus-visible { color: var(--accent); }
+  /* Nothing can be pointed at or tabbed to until the pass has finished (Logan 2026-12-02) */
+  .cycle.locked .cycle-orb, .cycle.locked .cycle-stages li { pointer-events: none; }
   @media (min-width: 761px) {
     .cycle { display: block; position: relative; height: 28rem; }
     .cycle-ring { position: absolute; left: 50%; top: 3.75rem; width: 22rem; margin-left: -11rem; }
@@ -225,32 +227,32 @@
     .cycle-stages .k6 { right: calc(50% + 9.4rem); top: 10.9rem; width: calc(50% - 9.4rem); transform: translateY(-50%); text-align: right; }
   }
   @media (prefers-reduced-motion: no-preference) {
-    /* One pass of about twenty-four seconds, replayed each time the page is opened (Logan 2026-11-26: no "First we…" cue, faster; the centre line fades in
+    /* One pass of about twelve seconds (twice the earlier speed, Logan 2026-12-02), replayed each time the page is opened (Logan 2026-11-26: no "First we…" cue, faster; the centre line fades in
        first and holds before anything moves). Per stage: the orb and its name, a line about it in the centre, and when that has faded the next piece of the
        circle draws. No ring is visible until the work moves forward. */
-    .cycle-desc { animation: cyc-desc 2.2s ease both; }
-    .cycle-orb, .cycle-stages li, .cycle-full, .cycle-node { animation: fadein .6s ease both; }
-    .cycle-arc { stroke-dasharray: 116 116; animation: cyc-draw .9s cubic-bezier(.4,0,.2,1) both; }
-    .cycle-desc.k1 { animation-delay: 0.22s; animation-duration: 4.62s; }
-    .cycle-orb.k1, .cycle-stages .k1 { animation-delay: 2.64s; }
-    .cycle-arc.a1 { animation-delay: 4.84s; }
-    .cycle-orb.k2, .cycle-stages .k2 { animation-delay: 5.72s; }
-    .cycle-desc.k2 { animation-delay: 6.05s; }
-    .cycle-arc.a2 { animation-delay: 8.25s; }
-    .cycle-orb.k3, .cycle-stages .k3 { animation-delay: 9.13s; }
-    .cycle-desc.k3 { animation-delay: 9.46s; }
-    .cycle-arc.a3 { animation-delay: 11.66s; }
-    .cycle-orb.k4, .cycle-stages .k4 { animation-delay: 12.54s; }
-    .cycle-desc.k4 { animation-delay: 12.87s; }
-    .cycle-arc.a4 { animation-delay: 15.07s; }
-    .cycle-orb.k5, .cycle-stages .k5 { animation-delay: 15.95s; }
-    .cycle-desc.k5 { animation-delay: 16.28s; }
-    .cycle-arc.a5 { animation-delay: 18.48s; }
-    .cycle-orb.k6, .cycle-stages .k6 { animation-delay: 19.36s; }
-    .cycle-desc.k6 { animation-delay: 19.69s; }
-    .cycle-arc.a6 { animation-delay: 21.89s; animation-duration: 1s; }
-    .cycle-full { animation-delay: 23.1s; animation-duration: .8s; }
-    .cycle-node { animation-delay: 23.87s; }
+    .cycle-desc { animation: cyc-desc 1.1s ease both; }
+    .cycle-orb, .cycle-stages li, .cycle-full, .cycle-node { animation: fadein .3s ease both; }
+    .cycle-arc { stroke-dasharray: 116 116; animation: cyc-draw .45s cubic-bezier(.4,0,.2,1) both; }
+    .cycle-desc.k1 { animation-delay: 0.11s; animation-duration: 2.31s; }
+    .cycle-orb.k1, .cycle-stages .k1 { animation-delay: 1.32s; }
+    .cycle-arc.a1 { animation-delay: 2.42s; }
+    .cycle-orb.k2, .cycle-stages .k2 { animation-delay: 2.86s; }
+    .cycle-desc.k2 { animation-delay: 3.025s; }
+    .cycle-arc.a2 { animation-delay: 4.125s; }
+    .cycle-orb.k3, .cycle-stages .k3 { animation-delay: 4.565s; }
+    .cycle-desc.k3 { animation-delay: 4.73s; }
+    .cycle-arc.a3 { animation-delay: 5.83s; }
+    .cycle-orb.k4, .cycle-stages .k4 { animation-delay: 6.27s; }
+    .cycle-desc.k4 { animation-delay: 6.435s; }
+    .cycle-arc.a4 { animation-delay: 7.535s; }
+    .cycle-orb.k5, .cycle-stages .k5 { animation-delay: 7.975s; }
+    .cycle-desc.k5 { animation-delay: 8.14s; }
+    .cycle-arc.a5 { animation-delay: 9.24s; }
+    .cycle-orb.k6, .cycle-stages .k6 { animation-delay: 9.68s; }
+    .cycle-desc.k6 { animation-delay: 9.845s; }
+    .cycle-arc.a6 { animation-delay: 10.945s; animation-duration: .5s; }
+    .cycle-full { animation-delay: 11.55s; animation-duration: .4s; }
+    .cycle-node { animation-delay: 11.935s; }
     @keyframes cyc-desc { 0% { opacity: 0; } 16%, 82% { opacity: 1; } 100% { opacity: 0; } }
     @keyframes cyc-draw { from { stroke-dashoffset: 116; } to { stroke-dashoffset: 0; } }
   }
@@ -386,7 +388,7 @@
             <path class="cycle-arc a4" d="M179.12 348.54 A150 150 0 0 1 81.8 292.35"/>
             <path class="cycle-arc a5" d="M60.92 256.19 A150 150 0 0 1 60.92 143.81"/>
             <path class="cycle-arc a6" d="M81.8 107.65 A150 150 0 0 1 179.12 51.46"/>
-            <g class="cycle-node"><circle r="3" fill="#ffffff"><animateMotion dur="12s" repeatCount="indefinite" path="M200 50 A150 150 0 1 1 200 350 A150 150 0 1 1 200 50"/></circle></g>
+            <g class="cycle-node"><circle r="3" fill="#ffffff"><animateMotion dur="6s" repeatCount="indefinite" path="M200 50 A150 150 0 1 1 200 350 A150 150 0 1 1 200 50"/></circle></g>
             <g class="cycle-orb k1" transform="translate(200 50)"><circle r="26" fill="url(#cyc-halo)"/><circle r="9.5" fill="url(#cyc-core)"/></g>
             <g class="cycle-orb k2" transform="translate(329.9 125)"><circle r="26" fill="url(#cyc-halo)"/><circle r="9.5" fill="url(#cyc-core)"/></g>
             <g class="cycle-orb k3" transform="translate(329.9 275)"><circle r="26" fill="url(#cyc-halo)"/><circle r="9.5" fill="url(#cyc-core)"/></g>
@@ -557,11 +559,32 @@
       };
       Array.prototype.forEach.call(cycle.querySelectorAll('.cycle-orb, .cycle-stages li'), function (el) {
         var k = ((el.getAttribute('class') || '').match(/\bk[1-6]\b/) || [])[0];
-        el.addEventListener('pointerenter', function () { setStage(k); });
+        el.addEventListener('pointerenter', function () { if (!cycle.classList.contains('locked')) setStage(k); });
         el.addEventListener('pointerleave', function () { setStage(null); });
-        el.addEventListener('focus', function () { setStage(k); });
+        el.addEventListener('focus', function () { if (!cycle.classList.contains('locked')) setStage(k); });
         el.addEventListener('blur', function () { setStage(null); });
       });
+
+      // The stages only become live once the pass has finished: locked while it plays, unlocked when the last piece (the orbit node) has faded in.
+      // Each visit to the page replays the pass, so it locks again. Reduced motion has no pass, so it is never locked.
+      var stageItems = cycle.querySelectorAll('.cycle-stages li');
+      var cycleNode = cycle.querySelector('.cycle-node');
+      var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var unlockTimer;
+      var setLocked = function (on) {
+        cycle.classList.toggle('locked', on);
+        for (var i = 0; i < stageItems.length; i++) stageItems[i].setAttribute('tabindex', on ? '-1' : '0');
+        if (on) setStage(null);
+        clearTimeout(unlockTimer);
+      };
+      var lockForPass = function () {
+        if (still || !cycle.closest('.page.active')) return;
+        setLocked(true);
+        unlockTimer = setTimeout(function () { setLocked(false); }, 13000); // backstop in case the end of the pass is never reported
+      };
+      if (cycleNode) cycleNode.addEventListener('animationend', function () { setLocked(false); });
+      window.addEventListener('hashchange', lockForPass);
+      lockForPass();
     }
 
   })();
