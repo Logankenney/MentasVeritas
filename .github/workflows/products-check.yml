@@ -1,0 +1,71 @@
+name: Products check
+
+# The Products menu, the "What we build" cards and the Organization brand list of index.html are loaded from
+# products.json, a copy published from Jarvis (the control copy is docs/mentis/documents/site/products.json there,
+# MV-025). This check fails if products.json was edited here (its SHA-256 no longer matches) or if the page no longer
+# shows exactly what products.json lists, or a listed product page is missing. Change the list in Jarvis and push it
+# again (tools/site_sync.py products push).
+# This file itself comes from Jarvis (docs/mentis/documents/site/products-check.yml).
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check index.html against products.json
+        run: |
+          python3 - <<'PY'
+          import hashlib, html, json, pathlib, re, sys
+          pub = json.loads(pathlib.Path("products.json").read_text(encoding="utf-8"))
+          items = pub["products"]
+          page = pathlib.Path("index.html").read_text(encoding="utf-8")
+          bad = []
+          if hashlib.sha256(json.dumps(items, sort_keys=True, ensure_ascii=False).encode()).hexdigest() != pub.get("sha256"):
+              bad.append("products.json was edited here: its SHA-256 no longer matches; change the list in Jarvis")
+          A = re.compile(r'<a(?: class="[^"]*")? href="([^"]*)"(?: rel="([^"]*)")?>(.*?)</a>', re.S)
+          def block(opener):
+              i = page.find(opener)
+              if i < 0:
+                  bad.append("not found: " + opener)
+                  return ""
+              start = page.index("\n", i) + 1
+              depth, pos = 1, start
+              while depth:
+                  m = re.compile(r"<(/?)div\b").search(page, pos)
+                  depth += -1 if m.group(1) else 1
+                  pos = m.end()
+              return page[start:m.start()]
+          menu = [(html.unescape(h), r or None, html.unescape(t.strip()))
+                  for h, r, t in A.findall(block('<div class="menu-list" id="products-list" aria-label="Products">'))]
+          if menu != [(p["menu_href"], "noopener", p["name"]) if p.get("menu_href") else (p["href"], p["rel"], p["name"]) for p in items]:
+              bad.append("Products menu differs from products.json")
+          cards = []
+          for b in re.findall(r'<div class="product">(.*?)</div>', block('<div class="products">'), re.S):
+              h3, tp, a = re.search(r"<h3>(.*?)</h3>", b, re.S), re.search(r"<p>(.*?)</p>", b, re.S), A.search(b)
+              cards.append((html.unescape(h3.group(1).strip()) if h3 else "", html.unescape(tp.group(1).strip()) if tp else "",
+                            html.unescape(a.group(1)) if a else "", (a.group(2) or None) if a else None,
+                            html.unescape(a.group(3).strip()) if a else ""))
+          if cards != [(p["name"], p["tagline"], p["href"], p["rel"], p["button"]) for p in items]:
+              bad.append("What we build cards differ from products.json")
+          brands = None
+          for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', page, re.S):
+              org = json.loads(m.group(1))
+              if org.get("@type") == "Organization":
+                  brands = [(b.get("name"), b.get("url")) for b in org.get("brand", [])]
+          live = pub.get("live", "https://mentisveritas.com/").rstrip("/")
+          if brands != [(p["name"], p["href"] if p["href"].startswith("https://") else live + p["href"]) for p in items if p["brand"]]:
+              bad.append("Organization brand list differs from products.json")
+          for p in items:
+              if p.get("page") and not pathlib.Path(p["page"]).is_file():
+                  bad.append("product page missing: " + p["page"])
+          print("\n".join(bad) or f"ok: {len(items)} products, page matches products.json")
+          sys.exit(1 if bad else 0)
+          PY
