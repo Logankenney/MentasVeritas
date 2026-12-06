@@ -1,0 +1,63 @@
+{
+ "source": "docs/mentis/documents/site/products.json",
+ "doc": "MV-025 Mentis Veritas Products (control copy)",
+ "sha256": "fa8975a803ece6186dab7125942975ab602049a37f1ef83f94cd5d5e6579dacc",
+ "products": [
+  {
+   "name": "Noodle Mind Ai",
+   "href": "https://logankenney.github.io/Noodle/",
+   "rel": "noopener",
+   "brand": true,
+   "tagline": "An Ai that takes your idea and makes it better.",
+   "button": "Visit Noodle Mind Ai"
+  },
+  {
+   "name": "Smart Docs Ai",
+   "href": "https://logankenney.github.io/smart-docs-ai/",
+   "rel": "noopener",
+   "brand": true,
+   "tagline": "Ai document control. Every revision, every approval, on record.",
+   "button": "Visit Smart Docs Ai"
+  },
+  {
+   "name": "Agile Ai",
+   "href": "https://logankenney.github.io/Agile_Ai/",
+   "rel": "noopener",
+   "brand": true,
+   "tagline": "Ai project management. Every next step, on schedule.",
+   "button": "Visit Agile Ai"
+  },
+  {
+   "name": "Gabriel Ai",
+   "href": "/gabriel/",
+   "rel": null,
+   "brand": false,
+   "tagline": "Divine information. God Mode answers and ideas from anything you bring.",
+   "button": "Visit Gabriel Ai"
+  },
+  {
+   "name": "Family Map Ai",
+   "href": "https://logankenney.github.io/Family-History/",
+   "rel": "noopener",
+   "brand": true,
+   "tagline": "A family's history, mapped. Every ancestor, every place, on one tree. Private to the family: sign in to open.",
+   "button": "Sign in to Family Map Ai"
+  },
+  {
+   "name": "Submittal Ai",
+   "href": "https://logankenney.github.io/Submittal-Ai/",
+   "rel": "noopener",
+   "brand": true,
+   "tagline": "Ai submittals for structural steel. Every drawing, every revision, on record.",
+   "button": "Visit Submittal Ai"
+  },
+  {
+   "name": "Traveler Ai",
+   "href": "https://logankenney.github.io/Traveler-Ai/",
+   "rel": "noopener",
+   "brand": true,
+   "tagline": "Trip planner, travel tracker and live Ai trip assistant. Every trip, every leg, on record.",
+   "button": "Visit Traveler Ai"
+  }
+ ]
+}
