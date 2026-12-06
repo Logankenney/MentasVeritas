@@ -2,8 +2,18 @@
  "source": "docs/mentis/documents/site/products.json",
  "doc": "MV-025 Mentis Veritas Products (control copy)",
  "live": "https://mentisveritas.com/",
- "sha256": "dde75533cbd25ccf25c8b4413a4be565b970b5d871e6e43ed43be762d99a8b5e",
+ "sha256": "cbfcbcdb8f67176e5f359ce6c69da1a4a5bf9ce8650fbe81803e83cb670d1214",
  "products": [
+  {
+   "name": "Traveler Ai",
+   "href": "/traveler-ai/",
+   "rel": null,
+   "brand": true,
+   "page": "traveler-ai/index.html",
+   "menu_href": "https://logankenney.github.io/Traveler-Ai/",
+   "tagline": "Travel made easy, with support at every step.",
+   "button": "Visit Traveler Ai"
+  },
   {
    "name": "Noodle Mind Ai",
    "href": "https://logankenney.github.io/Noodle/",
@@ -51,16 +61,6 @@
    "brand": true,
    "tagline": "Ai submittals for structural steel. Every drawing, every revision, on record.",
    "button": "Visit Submittal Ai"
-  },
-  {
-   "name": "Traveler Ai",
-   "href": "/traveler-ai/",
-   "rel": null,
-   "brand": true,
-   "page": "traveler-ai/index.html",
-   "menu_href": "https://logankenney.github.io/Traveler-Ai/",
-   "tagline": "Trip planner, travel tracker and live Ai trip assistant. Every trip, every leg, on record.",
-   "button": "Visit Traveler Ai"
   }
  ]
 }
