@@ -2,7 +2,7 @@
  "source": "docs/mentis/documents/site/products.json",
  "doc": "MV-025 Mentis Veritas Products (control copy)",
  "live": "https://mentisveritas.com/",
- "sha256": "bb81750e01a94d4d53a89f4ac9929ca482835be1e6bac95980a7da58a004cc04",
+ "sha256": "dde75533cbd25ccf25c8b4413a4be565b970b5d871e6e43ed43be762d99a8b5e",
  "products": [
   {
    "name": "Noodle Mind Ai",
@@ -41,8 +41,8 @@
    "href": "https://logankenney.github.io/Family-History/",
    "rel": "noopener",
    "brand": true,
-   "tagline": "A family's history, mapped. Every ancestor, every place, on one tree. Private to the family: sign in to open.",
-   "button": "Sign in to Family Map Ai"
+   "tagline": "A family's history, mapped. Every ancestor, every place, on one tree.",
+   "button": "Visit Family Map Ai"
   },
   {
    "name": "Submittal Ai",
