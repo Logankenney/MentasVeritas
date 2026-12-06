@@ -3,7 +3,8 @@ name: Products check
 # The Products menu, the "What we build" cards and the Organization brand list of index.html are loaded from
 # products.json, a copy published from Jarvis (the control copy is docs/mentis/documents/site/products.json there,
 # MV-025). This check fails if products.json was edited here (its SHA-256 no longer matches) or if the page no longer
-# shows exactly what products.json lists. Change the list in Jarvis and push it again (tools/site_sync.py products push).
+# shows exactly what products.json lists, or a listed product page is missing. Change the list in Jarvis and push it
+# again (tools/site_sync.py products push).
 # This file itself comes from Jarvis (docs/mentis/documents/site/products-check.yml).
 
 on:
@@ -59,8 +60,12 @@ jobs:
               org = json.loads(m.group(1))
               if org.get("@type") == "Organization":
                   brands = [(b.get("name"), b.get("url")) for b in org.get("brand", [])]
-          if brands != [(p["name"], p["href"]) for p in items if p["brand"]]:
+          live = pub.get("live", "https://mentisveritas.com/").rstrip("/")
+          if brands != [(p["name"], p["href"] if p["href"].startswith("https://") else live + p["href"]) for p in items if p["brand"]]:
               bad.append("Organization brand list differs from products.json")
+          for p in items:
+              if p.get("page") and not pathlib.Path(p["page"]).is_file():
+                  bad.append("product page missing: " + p["page"])
           print("\n".join(bad) or f"ok: {len(items)} products, page matches products.json")
           sys.exit(1 if bad else 0)
           PY
