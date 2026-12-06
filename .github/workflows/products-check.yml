@@ -45,7 +45,7 @@ jobs:
               return page[start:m.start()]
           menu = [(html.unescape(h), r or None, html.unescape(t.strip()))
                   for h, r, t in A.findall(block('<div class="menu-list" id="products-list" aria-label="Products">'))]
-          if menu != [(p["href"], p["rel"], p["name"]) for p in items]:
+          if menu != [(p["menu_href"], "noopener", p["name"]) if p.get("menu_href") else (p["href"], p["rel"], p["name"]) for p in items]:
               bad.append("Products menu differs from products.json")
           cards = []
           for b in re.findall(r'<div class="product">(.*?)</div>', block('<div class="products">'), re.S):

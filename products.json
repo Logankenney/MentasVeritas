@@ -2,7 +2,7 @@
  "source": "docs/mentis/documents/site/products.json",
  "doc": "MV-025 Mentis Veritas Products (control copy)",
  "live": "https://mentisveritas.com/",
- "sha256": "251e518b4c866a9ed9ea9c43e13414432f00208505c0387f96d4d546313920fe",
+ "sha256": "bb81750e01a94d4d53a89f4ac9929ca482835be1e6bac95980a7da58a004cc04",
  "products": [
   {
    "name": "Noodle Mind Ai",
@@ -58,6 +58,7 @@
    "rel": null,
    "brand": true,
    "page": "traveler-ai/index.html",
+   "menu_href": "https://logankenney.github.io/Traveler-Ai/",
    "tagline": "Trip planner, travel tracker and live Ai trip assistant. Every trip, every leg, on record.",
    "button": "Visit Traveler Ai"
   }
