@@ -1,0 +1,22 @@
+{
+  "Albert": {
+    "agent": "Albert",
+    "bytes": 25590,
+    "control": "Jarvis Mee Agents",
+    "global": "MeeAlbert",
+    "mee_rev": 12,
+    "path": "mee/albert.js",
+    "sha256": "9be96636c9f7dab006c511d138631c6cdf88d53614f897047df6514b975f91b4",
+    "source": "docs/Mee Agents/Albert/albert.js"
+  },
+  "Gabriel": {
+    "agent": "Gabriel",
+    "bytes": 38050,
+    "control": "Jarvis Mee Agents",
+    "global": "MeeGabriel",
+    "mee_rev": 11,
+    "path": "mee/gabriel.js",
+    "sha256": "a01cce74c839985b9bc1f610495e5a46548c14c9d209f489f5f6d1c3f0a5948e",
+    "source": "docs/Mee Agents/Gabriel/gabriel.js"
+  }
+}
