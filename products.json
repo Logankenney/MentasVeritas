@@ -1,0 +1,66 @@
+{
+ "source": "docs/mentis/documents/site/products.json",
+ "doc": "MV-025 Mentis Veritas Products (control copy)",
+ "live": "https://mentisveritas.com/",
+ "sha256": "cbfcbcdb8f67176e5f359ce6c69da1a4a5bf9ce8650fbe81803e83cb670d1214",
+ "products": [
+  {
+   "name": "Traveler Ai",
+   "href": "/traveler-ai/",
+   "rel": null,
+   "brand": true,
+   "page": "traveler-ai/index.html",
+   "menu_href": "https://logankenney.github.io/Traveler-Ai/",
+   "tagline": "Travel made easy, with support at every step.",
+   "button": "Visit Traveler Ai"
+  },
+  {
+   "name": "Noodle Mind Ai",
+   "href": "https://logankenney.github.io/Noodle/",
+   "rel": "noopener",
+   "brand": true,
+   "tagline": "An Ai that takes your idea and makes it better.",
+   "button": "Visit Noodle Mind Ai"
+  },
+  {
+   "name": "Smart Docs Ai",
+   "href": "https://logankenney.github.io/smart-docs-ai/",
+   "rel": "noopener",
+   "brand": true,
+   "tagline": "Ai document control. Every revision, every approval, on record.",
+   "button": "Visit Smart Docs Ai"
+  },
+  {
+   "name": "Agile Ai",
+   "href": "https://logankenney.github.io/Agile_Ai/",
+   "rel": "noopener",
+   "brand": true,
+   "tagline": "Ai project management. Every next step, on schedule.",
+   "button": "Visit Agile Ai"
+  },
+  {
+   "name": "Gabriel Ai",
+   "href": "/gabriel/",
+   "rel": null,
+   "brand": false,
+   "tagline": "Divine information. God Mode answers and ideas from anything you bring.",
+   "button": "Visit Gabriel Ai"
+  },
+  {
+   "name": "Family Map Ai",
+   "href": "https://logankenney.github.io/Family-History/",
+   "rel": "noopener",
+   "brand": true,
+   "tagline": "A family's history, mapped. Every ancestor, every place, on one tree.",
+   "button": "Visit Family Map Ai"
+  },
+  {
+   "name": "Submittal Ai",
+   "href": "https://logankenney.github.io/Submittal-Ai/",
+   "rel": "noopener",
+   "brand": true,
+   "tagline": "Ai submittals for structural steel. Every drawing, every revision, on record.",
+   "button": "Visit Submittal Ai"
+  }
+ ]
+}
