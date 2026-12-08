@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dogear Ai · A Mentis Veritas product</title>
+<meta name="description" content="Dogear Ai: Ai notes. Write it once, find it for good. A Mentis Veritas product.">
+<link rel="canonical" href="https://mentisveritas.com/dogear-ai/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mentis Veritas">
+<meta property="og:title" content="Dogear Ai · A Mentis Veritas product">
+<meta property="og:description" content="Ai notes. Write it once, find it for good.">
+<meta property="og:url" content="https://mentisveritas.com/dogear-ai/">
+<meta property="og:image" content="https://mentisveritas.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dogear Ai", "url": "https://mentisveritas.com/dogear-ai/", "applicationCategory": "ProductivityApplication", "operatingSystem": "Windows", "description": "Ai notes. Write it once, find it for good.", "publisher": {"@type": "Organization", "name": "Mentis Veritas", "url": "https://mentisveritas.com/"}}</script>
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+  /* Same look as mentisveritas.com: black, open, one accent of the product's own. */
+  :root {
+    --bg: #000000; --fg: #ffffff; --fg-2: #d0d0d5; --rule: #2e2e33; --accent: #e8d27a; --accent-soft: #262008;
+    --display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --body: "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif; color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 18px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header.site-header { border-bottom: 1px solid var(--rule); }
+  header.site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .brand { display: flex; align-items: center; gap: .6rem; color: var(--fg); text-decoration: none; font-family: var(--display); font-size: 1.15rem; }
+  .mark { width: 30px; height: 30px; }
+  nav a { color: var(--fg-2); text-decoration: none; font-size: .95rem; margin-left: 1.4rem; }
+  nav a:hover, nav a:focus-visible { color: var(--fg); }
+  .hero { padding-top: 72px; padding-bottom: 40px; display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; }
+  .eyebrow { font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin: 0 0 .8rem; }
+  h1 { font-family: var(--display); font-weight: 300; font-size: clamp(3rem, 8vw, 4.8rem); line-height: 1; letter-spacing: -.015em; margin: 0; }
+  .lede { font-size: 1.2rem; color: var(--fg-2); margin: 1.2rem 0 0; max-width: 32rem; }
+  .motto { font-family: var(--display); font-size: 1.35rem; margin: 1rem 0 0; }
+  .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
+  .btn { display: inline-block; padding: .75rem 1.3rem; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 1rem; }
+  .btn.primary { background: var(--accent); color: #000; }
+  .btn.ghost { border: 1px solid var(--rule); color: var(--fg); }
+  .btn:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
+  .art { width: 100%; height: auto; display: block; }
+  .art .line { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+  .art .soft { fill: none; stroke: var(--fg-2); stroke-width: 2; stroke-linecap: round; opacity: .45; }
+  .art .fill { fill: var(--accent); }
+  .art .well { fill: var(--accent-soft); stroke: var(--rule); stroke-width: 1.5; }
+  .art .dot { fill: #fff; stroke: var(--accent); stroke-width: 3; }
+  .art .label { fill: var(--fg-2); font: 500 13px var(--body); }
+  .art .draw { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 7s ease-in-out infinite; }
+  .art .blink { animation: blink 1.6s ease-in-out infinite; }
+  @keyframes draw { 0% { stroke-dashoffset: 1000; } 75%, 100% { stroke-dashoffset: 0; } }
+  @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+  section { padding: 48px 0; border-top: 1px solid var(--rule); }
+  h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.75rem, 4vw, 2.4rem); line-height: 1.15; margin: 0 0 1.6rem; }
+  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 36px; }
+  .features h3 { font-family: var(--display); font-weight: 500; font-size: 1.25rem; margin: 0 0 .4rem; }
+  .features p { margin: 0; color: var(--fg-2); font-size: 1rem; }
+  .facts { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.6rem; padding: 0; list-style: none; }
+  .facts li { border: 1px solid var(--rule); border-radius: 999px; padding: .25rem .8rem; font-size: .9rem; color: var(--fg-2); }
+  .status { color: var(--fg-2); max-width: 44rem; margin: 0; }
+  .closing { text-align: center; }
+  .closing .actions { justify-content: center; }
+  footer { border-top: 1px solid var(--rule); padding: 28px 0; color: var(--fg-2); font-size: .9rem; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+  footer a { color: var(--fg-2); }
+  @media (max-width: 820px) { .hero { grid-template-columns: 1fr; padding-top: 48px; } .features { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 540px) { .features { grid-template-columns: 1fr; } nav a:not(:last-child) { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .art .draw { animation: none; stroke-dashoffset: 0; } .art .blink { animation: none; } }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Mentis Veritas home">
+      <svg class="mark" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><clipPath id="mv-v"><rect x="56" y="0" width="88" height="200"/></clipPath></defs>
+        <path d="M46 158 V46 L100 128 L154 46 V158" fill="none" stroke="#ffffff" stroke-width="20" stroke-miterlimit="6"/>
+        <path clip-path="url(#mv-v)" d="M46 158 V46 L100 128 L154 46 V158" fill="none" stroke="#7fa6e0" stroke-width="21" stroke-miterlimit="6"/>
+      </svg>
+      <span>Mentis Veritas</span>
+    </a>
+    <nav aria-label="Dogear Ai">
+      <a href="#features">Features</a>
+      <a href="#status">Where it stands</a>
+      <a href="/#products">All products</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <p class="eyebrow">A Mentis Veritas product</p>
+      <h1>Dogear Ai</h1>
+      <p class="lede">Notes that file themselves. Write it down once; an Ai clerk numbers it, files it and keeps all its versions, so the corner you folded is still there next year.</p>
+      <p class="motto">Written once. Kept for good.</p>
+      <div class="actions">
+        <a class="btn primary" href="#features">See what it does</a>
+        <a class="btn ghost" href="/#products">All products</a>
+      </div>
+    </div>
+    <svg class="art" viewBox="0 0 520 360" role="img" aria-label="A page with its top corner folded down and lines of writing appearing on it.">
+      <path class="well" d="M150 40 H330 L390 100 V320 H150 Z"/>
+      <path class="line" d="M330 40 V100 H390"/>
+      <path class="line" d="M330 40 L390 100"/>
+      <path class="line draw" pathLength="1000" d="M185 140 H355 M185 180 H355 M185 220 H320 M185 260 H280"/>
+      <circle class="fill blink" cx="296" cy="260" r="5"/>
+    </svg>
+  </div>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>Write it, find it, never lose it.</h2>
+      <ul class="facts" aria-label="At a glance">
+        <li>Notes</li><li>Revisions</li><li>Archive</li><li>To-dos</li><li>Search</li>
+      </ul>
+      <div class="features">
+        <div><h3>Notes that file themselves</h3><p>Each note gets a number and a place the moment it is written. No folders to tend.</p></div>
+        <div><h3>Edits kept</h3><p>A change is a new revision beside the old one. Nothing is overwritten.</p></div>
+        <div><h3>Archive, not delete</h3><p>A note you are done with is put away and can be brought back. Nothing is thrown out.</p></div>
+        <div><h3>Make it a to-do</h3><p>Turn a note into a task with one press, and keep the note as its background.</p></div>
+        <div><h3>One set of notes</h3><p>The desktop app and the web view show the same notes, in the same order.</p></div>
+        <div><h3>Works when the line drops</h3><p>A note written offline waits on your computer and is filed as soon as it can be, once.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="status">
+    <div class="wrap">
+      <h2>Where it stands</h2>
+      <p class="status">Dogear Ai runs today as a Windows desktop app inside Mentis Veritas, where it is in daily use. It is not on public release yet: there is no download and no sign-up on this page. When it opens to others, this page will say so.</p>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <h2>What did you mean to remember?</h2>
+      <div class="actions">
+        <a class="btn primary" href="/#products">All Mentis Veritas products</a>
+        <a class="btn ghost" href="/">mentisveritas.com</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Mentis Veritas LLC</span>
+    <a href="/">mentisveritas.com</a>
+  </div>
+</footer>
+</body>
+</html>

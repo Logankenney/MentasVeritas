@@ -2,7 +2,7 @@
  "source": "docs/mentis/documents/site/products.json",
  "doc": "MV-025 Mentis Veritas Products (control copy)",
  "live": "https://mentisveritas.com/",
- "sha256": "cbfcbcdb8f67176e5f359ce6c69da1a4a5bf9ce8650fbe81803e83cb670d1214",
+ "sha256": "d7a795e673deb0480618526efa17651ce932abb0695981efb646a09259455552",
  "products": [
   {
    "name": "Traveler Ai",
@@ -27,7 +27,7 @@
    "href": "https://logankenney.github.io/smart-docs-ai/",
    "rel": "noopener",
    "brand": true,
-   "tagline": "Ai document control. Every revision, every approval, on record.",
+   "tagline": "Ai document control. Revisions and approvals, all on record.",
    "button": "Visit Smart Docs Ai"
   },
   {
@@ -51,7 +51,7 @@
    "href": "https://logankenney.github.io/Family-History/",
    "rel": "noopener",
    "brand": true,
-   "tagline": "A family's history, mapped. Every ancestor, every place, on one tree.",
+   "tagline": "A family's history, mapped. Ancestors and places, on one tree.",
    "button": "Visit Family Map Ai"
   },
   {
@@ -59,8 +59,62 @@
    "href": "https://logankenney.github.io/Submittal-Ai/",
    "rel": "noopener",
    "brand": true,
-   "tagline": "Ai submittals for structural steel. Every drawing, every revision, on record.",
+   "tagline": "Ai submittals for structural steel. Drawings and revisions, on record.",
    "button": "Visit Submittal Ai"
+  },
+  {
+   "name": "Rapport Ai",
+   "href": "/rapport-ai/",
+   "rel": null,
+   "brand": true,
+   "page": "rapport-ai/index.html",
+   "tagline": "Ai customer relationships. Know your customers, keep your promises.",
+   "button": "See Rapport Ai"
+  },
+  {
+   "name": "Dogear Ai",
+   "href": "/dogear-ai/",
+   "rel": null,
+   "brand": true,
+   "page": "dogear-ai/index.html",
+   "tagline": "Ai notes. Write it once, find it for good.",
+   "button": "See Dogear Ai"
+  },
+  {
+   "name": "Till Ai",
+   "href": "/till-ai/",
+   "rel": null,
+   "brand": true,
+   "page": "till-ai/index.html",
+   "tagline": "Ai receipts. Read, matched and filed for you.",
+   "button": "See Till Ai"
+  },
+  {
+   "name": "Shutter Ai",
+   "href": "/shutter-ai/",
+   "rel": null,
+   "brand": true,
+   "page": "shutter-ai/index.html",
+   "tagline": "Ai screen capture. Grab it, mark it up, keep it.",
+   "button": "See Shutter Ai"
+  },
+  {
+   "name": "Nimbus Ai",
+   "href": "/nimbus-ai/",
+   "rel": null,
+   "brand": true,
+   "page": "nimbus-ai/index.html",
+   "tagline": "Ai weather. The forecast, checked against what happened.",
+   "button": "See Nimbus Ai"
+  },
+  {
+   "name": "Vitals Ai",
+   "href": "/vitals-ai/",
+   "rel": null,
+   "brand": true,
+   "page": "vitals-ai/index.html",
+   "tagline": "Ai system health. Your machine's pulse, live.",
+   "button": "See Vitals Ai"
   }
  ]
 }
