@@ -2,7 +2,7 @@
  "source": "docs/mentis/documents/site/products.json",
  "doc": "MV-025 Mentis Veritas Products (control copy)",
  "live": "https://mentisveritas.com/",
- "sha256": "d7a795e673deb0480618526efa17651ce932abb0695981efb646a09259455552",
+ "sha256": "f51493d2ee1077fedc032ae4c9d1fe237066525fb946ecdc9f25017708b4babc",
  "products": [
   {
    "name": "Traveler Ai",
@@ -115,6 +115,24 @@
    "page": "vitals-ai/index.html",
    "tagline": "Ai system health. Your machine's pulse, live.",
    "button": "See Vitals Ai"
+  },
+  {
+   "name": "Pressmark Ai",
+   "href": "/pressmark-ai/",
+   "rel": null,
+   "brand": true,
+   "page": "pressmark-ai/index.html",
+   "tagline": "Ai print desk. The right page on the right paper, the first time.",
+   "button": "See Pressmark Ai"
+  },
+  {
+   "name": "Dockhand Ai",
+   "href": "/dockhand-ai/",
+   "rel": null,
+   "brand": true,
+   "page": "dockhand-ai/index.html",
+   "tagline": "Ai shipping desk. Packed right, tracked to the door.",
+   "button": "See Dockhand Ai"
   }
  ]
 }
