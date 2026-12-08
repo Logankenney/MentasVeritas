@@ -2,7 +2,7 @@
  "source": "docs/mentis/documents/site/products.json",
  "doc": "MV-025 Mentis Veritas Products (control copy)",
  "live": "https://mentisveritas.com/",
- "sha256": "f51493d2ee1077fedc032ae4c9d1fe237066525fb946ecdc9f25017708b4babc",
+ "sha256": "b2ba49a6cdb1286667d9d4e62eca17a9d32b03527b4bff7ce9ec2ade4787b3ae",
  "products": [
   {
    "name": "Traveler Ai",
@@ -133,6 +133,15 @@
    "page": "dockhand-ai/index.html",
    "tagline": "Ai shipping desk. Packed right, tracked to the door.",
    "button": "See Dockhand Ai"
+  },
+  {
+   "name": "Tallymark Ai",
+   "href": "/tallymark-ai/",
+   "rel": null,
+   "brand": true,
+   "page": "tallymark-ai/index.html",
+   "tagline": "Ai project tracking. Your hours and the Ai's, counted by project.",
+   "button": "See Tallymark Ai"
   }
  ]
 }
