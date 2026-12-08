@@ -2,7 +2,7 @@
  "source": "docs/mentis/documents/site/products.json",
  "doc": "MV-025 Mentis Veritas Products (control copy)",
  "live": "https://mentisveritas.com/",
- "sha256": "b2ba49a6cdb1286667d9d4e62eca17a9d32b03527b4bff7ce9ec2ade4787b3ae",
+ "sha256": "234e1af47c4f6d58a0fc2d526aedccf4bc5d9d88fe9f78b8c434d0582fd8e3cd",
  "products": [
   {
    "name": "Traveler Ai",
@@ -142,6 +142,15 @@
    "page": "tallymark-ai/index.html",
    "tagline": "Ai project tracking. Your hours and the Ai's, counted by project.",
    "button": "See Tallymark Ai"
+  },
+  {
+   "name": "Mise Ai",
+   "href": "/mise-ai/",
+   "rel": null,
+   "brand": true,
+   "page": "mise-ai/index.html",
+   "tagline": "Ai restaurant database. Every table, on the map.",
+   "button": "See Mise Ai"
   }
  ]
 }
