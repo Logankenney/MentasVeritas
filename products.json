@@ -2,7 +2,7 @@
  "source": "docs/mentis/documents/site/products.json",
  "doc": "MV-025 Mentis Veritas Products (control copy)",
  "live": "https://mentisveritas.com/",
- "sha256": "b2ba49a6cdb1286667d9d4e62eca17a9d32b03527b4bff7ce9ec2ade4787b3ae",
+ "sha256": "55980c5ff0bd43f88805a91bfed5c7a0747a5f3821d347a257ba9da520139b65",
  "products": [
   {
    "name": "Traveler Ai",
@@ -142,6 +142,24 @@
    "page": "tallymark-ai/index.html",
    "tagline": "Ai project tracking. Your hours and the Ai's, counted by project.",
    "button": "See Tallymark Ai"
+  },
+  {
+   "name": "Recipe Book Ai",
+   "href": "/recipe-book-ai/",
+   "rel": null,
+   "brand": true,
+   "page": "recipe-book-ai/index.html",
+   "tagline": "Ai cookbook. The dish you loved away, made at home.",
+   "button": "See Recipe Book Ai"
+  },
+  {
+   "name": "King Bee Ai",
+   "href": "/king-bee-ai/",
+   "rel": null,
+   "brand": true,
+   "page": "king-bee-ai/index.html",
+   "tagline": "Urban beehive services. Installs to harvest, in NY, CT, NJ and PA.",
+   "button": "See King Bee Ai"
   }
  ]
 }
