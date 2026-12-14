@@ -2,7 +2,7 @@
  "source": "docs/mentis/documents/site/products.json",
  "doc": "MV-025 Mentis Veritas Products (control copy)",
  "live": "https://mentisveritas.com/",
- "sha256": "55980c5ff0bd43f88805a91bfed5c7a0747a5f3821d347a257ba9da520139b65",
+ "sha256": "032337dc4e2b0662e47d50fb329d9c627b950747f92a9631837779b0cbd9a932",
  "products": [
   {
    "name": "Traveler Ai",
@@ -81,13 +81,13 @@
    "button": "See Dogear Ai"
   },
   {
-   "name": "Till Ai",
+   "name": "Expense System Ai",
    "href": "/till-ai/",
    "rel": null,
    "brand": true,
    "page": "till-ai/index.html",
    "tagline": "Ai receipts. Read, matched and filed for you.",
-   "button": "See Till Ai"
+   "button": "See Expense System Ai"
   },
   {
    "name": "Shutter Ai",
