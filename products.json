@@ -2,7 +2,7 @@
  "source": "docs/mentis/documents/site/products.json",
  "doc": "MV-025 Mentis Veritas Products (control copy)",
  "live": "https://mentisveritas.com/",
- "sha256": "032337dc4e2b0662e47d50fb329d9c627b950747f92a9631837779b0cbd9a932",
+ "sha256": "4469488a710c8b271efec1ac828efb8f638a4b603f337a7330313a2cd0fc8cbd",
  "products": [
   {
    "name": "Traveler Ai",
@@ -160,6 +160,15 @@
    "page": "king-bee-ai/index.html",
    "tagline": "Urban beehive services. Installs to harvest, in NY, CT, NJ and PA.",
    "button": "See King Bee Ai"
+  },
+  {
+   "name": "Brownstone Kitchen",
+   "href": "/brownstone-kitchen/",
+   "rel": null,
+   "brand": true,
+   "page": "brownstone-kitchen/index.html",
+   "tagline": "Small-batch sourdough. One release a week, picked up in New York.",
+   "button": "Visit Brownstone Kitchen"
   }
  ]
 }
