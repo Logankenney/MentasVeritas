@@ -46,6 +46,7 @@
   .motto { font-family: var(--display); font-size: 1.35rem; margin: 1rem 0 0; }
   .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
   .btn { display: inline-block; padding: .75rem 1.3rem; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 1rem; }
+  .btn[hidden] { display: none; }
   .btn.primary { background: var(--accent); color: #000; }
   .btn.ghost { border: 1px solid var(--rule); color: var(--fg); }
   .btn:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
@@ -102,6 +103,8 @@
       <p class="lede">Bears sewn by hand from the shirts, jeans and pajamas of someone you love and miss, with a careful record of where every piece is.</p>
       <p class="motto">Counted in. Approved by you. All of it home.</p>
       <div class="actions">
+        <!-- The website is not public yet. When it is: check the address, take "hidden" off both data-site-link buttons. -->
+        <a class="btn primary" href="https://logankenney.github.io/Forever-Bear/" rel="noopener" data-site-link hidden>Visit the Forever Bear website</a>
         <a class="btn primary" href="#features">See how it works</a>
         <a class="btn ghost" href="/#products">All products</a>
       </div>
@@ -157,6 +160,7 @@
     <div class="wrap">
       <h2>The shirt you cannot give away</h2>
       <div class="actions">
+        <a class="btn primary" href="https://logankenney.github.io/Forever-Bear/" rel="noopener" data-site-link hidden>Visit the Forever Bear website</a>
         <a class="btn primary" href="/#products">All Mentis Veritas products</a>
         <a class="btn ghost" href="/">mentisveritas.com</a>
       </div>
