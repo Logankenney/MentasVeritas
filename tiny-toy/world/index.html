@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Tiny's World · Tiny Toy Ai</title>
+<meta name="description" content="Tiny is a pet penguin with a mind of his own. Watch him explore his fishing village, and talk with him.">
+<link rel="canonical" href="https://mentisveritas.com/tiny-toy/world/">
+<link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css"></head><body data-phase="day">
+<section class="scene" aria-label="Tinyvik, a northern fishing village">
+  <canvas id="scene" role="img" aria-label="Tiny, a penguin in a green flannel scarf, out in a fishing village"></canvas>
+  <div class="top"><h1>Tiny's World</h1><p id="sky"></p></div>
+</section>
+<section class="snow"><div class="in">
+  <div class="talk"><div id="thread" role="log" aria-label="Conversation with Tiny" tabindex="0"></div>
+    <form id="say"><label for="word" class="vh">Talk to Tiny</label><input id="word" type="text" maxlength="300" autocomplete="off" placeholder="Talk to Tiny"><button id="go">Say It</button></form>
+    <div class="acts"><button id="yes" class="yes">Offer A Fish</button><button id="pat">Pat</button><label><input type="checkbox" id="fast">Fast Time</label></div>
+    <p class="hint">What you say can make him curious, but he decides what he does. He may not feel like talking, and he can leave whenever he wants</p></div>
+</div></section>
+<section class="sea"><div class="in">
+  <h2 id="land"></h2><p id="mapnote"></p><div class="scroll" id="mapbox"><svg id="map" viewBox="0 0 960 570" role="group" aria-label="Map of what Tiny has seen"></svg></div>
+  <h2>What He Knows</h2><p id="score"></p><div id="things"></div>
+  <h2>What He Thought About At Night</h2><div id="nights"></div>
+  <p class="fine">Tiny is an Ai character. Plain code on this page picks everything he does and says. His world, his memory and what you say to him stay in this browser and are not sent anywhere. <button id="reset">Start Over</button></p>
+  <p class="fine"><a href="/tiny-toy/" style="color:inherit">About Tiny Toy Ai</a>, a Mentis Veritas product</p>
+</div></section>
+<script src="tiny.js"></script><script src="world.js"></script><script src="mind.js"></script><script src="talk.js"></script><script src="town.js"></script><script src="game.js"></script></body></html>

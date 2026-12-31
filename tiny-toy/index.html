@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiny Toy Ai · A Mentis Veritas product</title>
+<meta name="description" content="Tiny Toy Ai: A pet penguin with a mind of his own. Visit him in his world. A Mentis Veritas product.">
+<link rel="canonical" href="https://mentisveritas.com/tiny-toy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mentis Veritas">
+<meta property="og:title" content="Tiny Toy Ai · A Mentis Veritas product">
+<meta property="og:description" content="A pet penguin with a mind of his own. Visit him in his world.">
+<meta property="og:url" content="https://mentisveritas.com/tiny-toy/">
+<meta property="og:image" content="https://mentisveritas.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Tiny Toy Ai", "url": "https://mentisveritas.com/tiny-toy/", "category": "Virtual pet", "description": "A pet penguin with a mind of his own. Visit him in his world.", "brand": {"@type": "Organization", "name": "Mentis Veritas", "url": "https://mentisveritas.com/"}}</script>
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+  /* Same look as mentisveritas.com: black, open, one accent of the product's own. */
+  :root {
+    --bg: #000000; --fg: #ffffff; --fg-2: #d0d0d5; --rule: #2e2e33; --accent: #6fd39a; --accent-soft: #12241a;
+    --display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --body: "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif; color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 18px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header.site-header { border-bottom: 1px solid var(--rule); }
+  header.site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .brand { display: flex; align-items: center; gap: .6rem; color: var(--fg); text-decoration: none; font-family: var(--display); font-size: 1.15rem; }
+  .mark { width: 30px; height: 30px; }
+  nav a { color: var(--fg-2); text-decoration: none; font-size: .95rem; margin-left: 1.4rem; }
+  nav a:hover, nav a:focus-visible { color: var(--fg); }
+  .hero { padding-top: 72px; padding-bottom: 40px; display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; }
+  .eyebrow { font-size: .8rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin: 0 0 .8rem; }
+  h1 { font-family: var(--display); font-weight: 300; font-size: clamp(3rem, 8vw, 4.8rem); line-height: 1; letter-spacing: -.015em; margin: 0; }
+  .lede { font-size: 1.2rem; color: var(--fg-2); margin: 1.2rem 0 0; max-width: 32rem; }
+  .motto { font-family: var(--display); font-size: 1.35rem; margin: 1rem 0 0; }
+  .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
+  .btn { display: inline-block; padding: .75rem 1.3rem; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 1rem; }
+  .btn[hidden] { display: none; }
+  .btn.primary { background: var(--accent); color: #000; }
+  .btn.ghost { border: 1px solid var(--rule); color: var(--fg); }
+  .btn:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
+  .art { width: 100%; max-width: 420px; aspect-ratio: 1; display: block; margin: 0 auto; }
+  section { padding: 48px 0; border-top: 1px solid var(--rule); }
+  h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.75rem, 4vw, 2.4rem); line-height: 1.15; margin: 0 0 1.6rem; }
+  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px 36px; }
+  .features h3 { font-family: var(--display); font-weight: 500; font-size: 1.25rem; margin: 0 0 .4rem; }
+  .features p { margin: 0; color: var(--fg-2); font-size: 1rem; }
+  .facts { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.6rem; padding: 0; list-style: none; }
+  .facts li { border: 1px solid var(--rule); border-radius: 999px; padding: .25rem .8rem; font-size: .9rem; color: var(--fg-2); }
+  .status { color: var(--fg-2); max-width: 44rem; margin: 0; }
+  .closing { text-align: center; }
+  .closing .actions { justify-content: center; }
+  footer { border-top: 1px solid var(--rule); padding: 28px 0; color: var(--fg-2); font-size: .9rem; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+  footer a { color: var(--fg-2); }
+  @media (max-width: 820px) { .hero { grid-template-columns: 1fr; padding-top: 48px; } .features { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 540px) { .features { grid-template-columns: 1fr; } nav a:not(:last-child) { display: none; } }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Mentis Veritas home">
+      <svg class="mark" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><clipPath id="mv-v"><rect x="56" y="0" width="88" height="200"/></clipPath></defs>
+        <path d="M46 158 V46 L100 128 L154 46 V158" fill="none" stroke="#ffffff" stroke-width="20" stroke-miterlimit="6"/>
+        <path clip-path="url(#mv-v)" d="M46 158 V46 L100 128 L154 46 V158" fill="none" stroke="#7fa6e0" stroke-width="21" stroke-miterlimit="6"/>
+      </svg>
+      <span>Mentis Veritas</span>
+    </a>
+    <nav aria-label="Tiny Toy Ai">
+      <a href="#features">Features</a>
+      <a href="#status">Where it stands</a>
+      <a href="/#products">All products</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <p class="eyebrow">A Mentis Veritas product, in development</p>
+      <h1>Tiny Toy Ai</h1>
+      <p class="lede">Tiny is a small penguin in a green flannel scarf. He lives in a northern fishing village, and he finds out about it by himself.</p>
+      <p class="motto">You can talk with him. You cannot steer him.</p>
+      <div class="actions">
+        <a class="btn primary" href="/tiny-toy/world/">Open Tiny's World</a>
+        <a class="btn ghost" href="/#products">All products</a>
+      </div>
+    </div>
+    <canvas class="art" id="tiny" role="img" aria-label="Tiny, a penguin in a green flannel scarf, waving"></canvas>
+  </div>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>He decides what he does.</h2>
+      <div class="features">
+        <div><h3>He explores</h3><p>Tiny starts out knowing only what he can see. The map of his village fills in as he walks.</p></div>
+        <div><h3>He finds things out</h3><p>He picks something up, guesses what it will do, tries it and remembers. Does it float? Does it ring?</p></div>
+        <div><h3>He talks, if he likes</h3><p>Say something, pat him or offer him a fish. It can make him curious. He can also walk away.</p></div>
+        <div><h3>He thinks at night</h3><p>While he sleeps he goes over his day, and what he makes of it changes what he wants to do next.</p></div>
+        <div><h3>A village with seasons</h3><p>A library, a movie theater, a hot spring, a pier and more. Snow in winter, blossom in spring.</p></div>
+        <div><h3>It stays with you</h3><p>His world, his memory and what you say to him are kept in your own browser. They are not sent to us.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="status">
+    <div class="wrap">
+      <h2>Where it stands</h2>
+      <p class="status">Tiny Toy Ai is in development. Tiny's World is an early version that runs in your browser, with no sign-up. Tiny is an Ai character: plain code picks what he does and says here, so he only understands simple things. There is one village so far.</p>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap">
+      <h2>See what he is up to</h2>
+      <div class="actions">
+        <a class="btn primary" href="/tiny-toy/world/">Open Tiny's World</a>
+        <a class="btn ghost" href="/#products">All Mentis Veritas products</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Mentis Veritas LLC</span>
+    <a href="/">mentisveritas.com</a>
+  </div>
+</footer>
+<script src="world/tiny.js"></script>
+<script>
+  (function () {
+    var cv = document.getElementById('tiny'), g = cv.getContext('2d'), still = matchMedia('(prefers-reduced-motion: reduce)');
+    function draw(ms) {
+      var r = Math.min(devicePixelRatio || 1, 2), w = cv.clientWidth, t = still.matches ? 1 : ms / 1000;
+      if (cv.width !== Math.round(w * r)) cv.width = cv.height = Math.round(w * r);
+      g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, w, w);
+      g.fillStyle = '#12241a'; g.beginPath(); g.arc(w / 2, w / 2, w * .48, 0, 7); g.fill();
+      g.translate(w / 2, w * .84); g.scale(w / 260, w / 260);
+      MeeTiny.draw(g, t, 1, { right: t % 8 < 3 ? 'wave' : 'down', left: 'down', mood: 1 });
+      if (!still.matches) requestAnimationFrame(draw);
+    }
+    if (window.MeeTiny) { requestAnimationFrame(draw); addEventListener('resize', function () { if (still.matches) requestAnimationFrame(draw); }); }
+  })();
+</script>
+</body>
+</html>
