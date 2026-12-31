@@ -2,7 +2,7 @@
  "source": "docs/mentis/documents/site/products.json",
  "doc": "MV-025 Mentis Veritas Products (control copy)",
  "live": "https://mentisveritas.com/",
- "sha256": "4469488a710c8b271efec1ac828efb8f638a4b603f337a7330313a2cd0fc8cbd",
+ "sha256": "10a2c6f858460df3c818d15c4f88670a6626594a3881029eb74ae2012cb2e517",
  "products": [
   {
    "name": "Traveler Ai",
@@ -169,6 +169,15 @@
    "page": "brownstone-kitchen/index.html",
    "tagline": "Small-batch sourdough. One release a week, picked up in New York.",
    "button": "Visit Brownstone Kitchen"
+  },
+  {
+   "name": "Forever Bear Ai",
+   "href": "/forever-bear/",
+   "rel": null,
+   "brand": true,
+   "page": "forever-bear/index.html",
+   "tagline": "Memory bears sewn from their clothes. Nothing is cut until you say yes.",
+   "button": "See Forever Bear Ai"
   }
  ]
 }
