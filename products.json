@@ -2,7 +2,7 @@
  "source": "docs/mentis/documents/site/products.json",
  "doc": "MV-025 Mentis Veritas Products (control copy)",
  "live": "https://mentisveritas.com/",
- "sha256": "10a2c6f858460df3c818d15c4f88670a6626594a3881029eb74ae2012cb2e517",
+ "sha256": "6aa39dfc268c0a19293f8a263bd3644867a2e3e0a1464f2a6c3b06a2d2b3c4c0",
  "products": [
   {
    "name": "Traveler Ai",
@@ -178,6 +178,15 @@
    "page": "forever-bear/index.html",
    "tagline": "Memory bears sewn from their clothes. Nothing is cut until you say yes.",
    "button": "See Forever Bear Ai"
+  },
+  {
+   "name": "Tiny Toy Ai",
+   "href": "/tiny-toy/",
+   "rel": null,
+   "brand": true,
+   "page": "tiny-toy/index.html",
+   "tagline": "A pet penguin with a mind of his own. Visit him in his world.",
+   "button": "See Tiny Toy Ai"
   }
  ]
 }
